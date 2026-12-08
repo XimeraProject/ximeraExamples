@@ -1,0 +1,7 @@
+\@for\xmcomp@pkg:=answer,multiple-choice,select-all,word-choice,%
+free-response,hint,foldable,proof,dialogue,verbatim,video,xkcd\do{%
+  \IfFileExists{ximera-\xmcomp@pkg.sty}%
+    {\typeout{Start loading ximera-\xmcomp@pkg (xmPreamble.tex)}\edef\xmcomp@tmp{\noexpand\RequirePackage{ximera-\xmcomp@pkg}}\xmcomp@tmp}%
+    {\PackageWarningNoLine{ximera-components}%
+       {ximera-\xmcomp@pkg.sty is not installed; skipped}}%
+}
